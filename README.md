@@ -31,5 +31,3 @@ Replace the source filename with the experiment you want to run. On Windows, run
 - Each experiment is stored in its own `.c` file.
 - Experiments 9 and 10 create `student.txt` and `attendance.txt` respectively in the program's working directory.
 - The programs are based on the supplied PSCP practical-record PDF. A few input bounds and file-reading details have been made safer while keeping the exercises' intended behaviour.
-
-# PSCP_lab_Experiments
